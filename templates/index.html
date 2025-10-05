@@ -1,0 +1,26 @@
+<html>
+
+<head>
+    <title>Flask Template Example</title>
+</head>
+
+<body>
+
+    <div>
+        <p>{{ message }}</p>
+        <p>{{ contacts }}</p>
+        <p>My Contacts:</p>
+        <ul>
+            {% for contact in contacts %}
+            <li>{{ contact }}</li>
+            {% endfor %}
+        </ul>
+        <h1>รูปภาพ</h1>
+        <img src="{{ url_for('static', filename='image3.jpg') }}" alt="รูปภาพตัวอย่าง">
+
+        
+
+    </div>
+</body>
+
+</html>
